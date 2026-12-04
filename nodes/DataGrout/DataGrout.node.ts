@@ -28,7 +28,7 @@ export class DataGrout implements INodeType {
 		defaults: { name: 'DataGrout' },
 		usableAsTool: true,
 		codex: {
-			categories: ['AI', 'Data & Storage'],
+			categories: ['Data & Storage'],
 			alias: ['DataGrout', 'Data Grout'],
 			resources: { primaryDocumentation: [{ url: 'https://library.datagrout.ai/' }] },
 		},
