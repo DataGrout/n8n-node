@@ -1,3 +1,14 @@
+## [0.7.1] - 2026-12-08
+
+Requested by n8n's verification review: searching the node panel for
+"DataGrout" returned no results.
+
+### Fixed
+- Both nodes appear in node panel search again. n8n treats a node in the `AI`
+  category as an AI sub-node and hides it from search until the workflow
+  already holds an AI node, so that category is gone and both nodes are listed
+  under **Data & Storage** only. AI Agents can still use DataGrout as a tool.
+
 ## [0.7.0] - 2026-11-10
 
 Requested by n8n's verification review: Dynamic Client Registration is not yet
