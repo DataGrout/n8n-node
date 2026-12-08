@@ -59,7 +59,7 @@ export class DataGroutTrigger implements INodeType {
 		description: 'Start a workflow when a DataGrout run or background task finishes or fails',
 		defaults: { name: 'DataGrout Trigger' },
 		codex: {
-			categories: ['AI', 'Data & Storage'],
+			categories: ['Data & Storage'],
 			alias: ['DataGrout', 'Data Grout'],
 			resources: { primaryDocumentation: [{ url: 'https://library.datagrout.ai/' }] },
 		},
